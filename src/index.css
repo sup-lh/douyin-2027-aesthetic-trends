@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif-editorial: 'Cormorant Garamond', 'Instrument Serif', Georgia, serif;
+    --font-serif-italic: 'Newsreader', 'Instrument Serif', Georgia, serif;
+    --font-sans-thin: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+    --font-rounded: 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans-thin);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F8F8F6;
+    color: #141518;
+  }
+}
+
+.font-editorial-serif {
+  font-family: var(--font-serif-editorial);
+}
+
+.font-italic-serif {
+  font-family: var(--font-serif-italic);
+}
+
+.font-thin-sans {
+  font-family: var(--font-sans-thin);
+}
+
+.font-rounded-display {
+  font-family: var(--font-rounded);
+}
+
+.font-code {
+  font-family: var(--font-mono);
+}
+
+/* Subtle fine museum grain overlay */
+.museum-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 0);
+  background-size: 4px 4px;
+}
+
+/* Custom sleek range input for HUD scrubber */
+input[type='range'].hud-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].hud-range::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.28;
+}
+
+input[type='range'].hud-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  background: currentColor;
+  margin-top: -4px;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].hud-range::-webkit-slider-thumb:hover {
+  transform: scale(1.25);
+}

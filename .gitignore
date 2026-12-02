@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local caches & env
+.env
+.env.*
+.douyin-cache/
+.DS_Store
+
+# Raw media binaries (never commit downloaded Douyin media)
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.webm
+*.mov
